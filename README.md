@@ -1,5 +1,8 @@
 # CRUD - Qonaq siyahısı
 
+<img width="440" height="960" alt="download" src="https://github.com/user-attachments/assets/644b3f4a-3edc-4ceb-a658-ae89ccb0f246" />
+
+
 React Native və Expo Router ilə hazırlanmış Dərs 7 tapşırığı. Qonaqları əlavə etmək, siyahıda göstərmək, gəliş statusunu dəyişmək və silmək mümkündür.
 
 ## Tapşırıqda olan funksiyalar
