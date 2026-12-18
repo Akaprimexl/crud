@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "CRUD - Qonaq Siyahisi",
+    "slug": "crud-guest-list",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "crudguestlist",
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
